@@ -1,6 +1,8 @@
-Sorry, too lazy to make a new description or something. 
+# PT_Deispeppinoified
+### An version of [PT-Unofficialfix](https://github.com/Dockronic/PT-UnofficialFix) thats meant for modding purposes.. i think?
 
-Decomp is **free-to-use**, but I would really appreciate if you credit me (Dockronic) if you use it. If there are bugs, crashes, some other stuff - please write me in my Discord Server (https://discord.gg/kJHURzRq97).
+> [!NOTE]
+> THIS DECOMP USES [PT-Unofficialfix](https://github.com/Dockronic/PT-UnofficialFix) AS A BASE WHICH IS A FORK OF [PT-Optimised](https://github.com/Dockronic/PT-Optimised) & [PT-EXtracted](https://github.com/setupwitch/Pizza-Tower-EXtracted)!
 
 # Dependencies
 - [Pizza Tower data file](https://store.steampowered.com/app/2231450/Pizza_Tower)
@@ -8,7 +10,9 @@ Decomp is **free-to-use**, but I would really appreciate if you credit me (Dockr
 - [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.8.2.0)
 - [GameMaker LTS IDE Version 2022.0.1.31](https://gms.yoyogames.com/GameMaker-Installer-2022.0.1.31.exe)
 - [GameMaker Runtime Version 2022.0.1.30](https://drive.google.com/file/d/1NGlNwAVUgff5biokP7SW8mbp4lYafb6e/view?usp=sharing)
-- [Steamworks SDK](https://partner.steamgames.com/?goto=%2Fdownloads%2Fsteamworks_sdk_155.zip)
+
+(theres no steamworks sdk, i ate it)
+
 # How To Install
 
 <details>
@@ -16,8 +20,6 @@ Decomp is **free-to-use**, but I would really appreciate if you credit me (Dockr
 
   1. Install the [GameMaker LTS IDE Version 2022.0.1.31](https://gms.yoyogames.com/GameMaker-Installer-2022.0.1.31.exe).
   2. Attempt to install LTS runtime 2022.1.30.
-  3. Download the [Steamworks SDK](https://partner.steamgames.com/?goto=%2Fdownloads%2Fsteamworks_sdk_155.zip)
-  4. extract the SDK to a new directory: `C:\steamworksSdk` (the extracted location must match this file path: `C:\steamworksSdk\Readme.txt`)
      
   <details>
     <summary><h2>If the runtime failed to install</h2></summary>
@@ -92,8 +94,11 @@ Decomp is **free-to-use**, but I would really appreciate if you credit me (Dockr
   7. Edit or remove the .gitignore file from the repository, this will allow you to commit the assets in git.
 </details>
 
-# Find an issue or inaccuracy?
 
-Please [report](https://github.com/crystallizedsparkle/Pizza-Tower-EXtracted/issues/new/choose) it!
+## Credits for this version of the decomp
+### theloser (me!) - for well making the modified decomp!
 
-<img width="81" height="67" alt="spr_candysona_deadDock" src="https://github.com/user-attachments/assets/76de59c1-f226-478a-bcdd-f62ea28f89fc" />
+### Hg - for fixing Swap Mode stuff (and fixing other bugs) entirely!
+
+# Find an issue
+### Please [report](https://github.com/theloser7455/PT_Deispeppinoified/issues/new/choose) it!
