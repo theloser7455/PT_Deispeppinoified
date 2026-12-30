@@ -1,13 +1,13 @@
 # PT_Deispeppinoified
 ### An version of [PT-Unofficialfix](https://github.com/Dockronic/PT-UnofficialFix) thats meant for modding purposes.. i think?
-
+### This version of the decomp basically tries to minimize all instances of ``ispeppino`` if you couldnt guess already.
 > [!NOTE]
-> THIS DECOMP USES [PT-Unofficialfix](https://github.com/Dockronic/PT-UnofficialFix) AS A BASE WHICH IS A FORK OF [PT-Optimised](https://github.com/Dockronic/PT-Optimised) & [PT-EXtracted](https://github.com/setupwitch/Pizza-Tower-EXtracted)!
+> ### THIS DECOMP USES [PT-Unofficialfix](https://github.com/Dockronic/PT-UnofficialFix) AS A BASE WHICH IS A FORK OF [PT-Optimised](https://github.com/Dockronic/PT-Optimised) & [PT-EXtracted](https://github.com/setupwitch/Pizza-Tower-EXtracted)!
 
 # Dependencies
 - [Pizza Tower data file](https://store.steampowered.com/app/2231450/Pizza_Tower)
 - [Pizza Tower Unofficial Fix Patch](https://gamebanana.com/tools/download/24401#FileInfo_1839669)
-- [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.8.2.0)
+- [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases/latest)
 - [GameMaker LTS IDE Version 2022.0.1.31](https://gms.yoyogames.com/GameMaker-Installer-2022.0.1.31.exe)
 - [GameMaker Runtime Version 2022.0.1.30](https://drive.google.com/file/d/1NGlNwAVUgff5biokP7SW8mbp4lYafb6e/view?usp=sharing)
 
@@ -100,5 +100,5 @@
 
 ### Hg - for fixing Swap Mode stuff (and fixing other bugs) entirely!
 
-# Find an issue
+# Find an issue?
 ### Please [report](https://github.com/theloser7455/PT_Deispeppinoified/issues/new/choose) it!
